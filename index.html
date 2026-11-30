@@ -592,11 +592,18 @@ a.igcard:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .igcard .ig-id b{font-size:24px!important;font-weight:800!important}
 .igcard .ig-btn{position:relative;isolation:isolate;overflow:hidden;background:transparent!important}
 .igcard .ig-btn::before{content:"";position:absolute;left:50%;top:50%;width:200%;aspect-ratio:1;z-index:-2;transform:translate(-50%,-50%);
-  background:conic-gradient(#D30041 0 62%,#FF8FA3 72%,#FFE3EA 78%,#FF8FA3 84%,#D30041 94%);animation:igbtn 3.2s linear infinite}
+  background:conic-gradient(#FF7A95 0 55%,#FFB3C1 66%,#FFF4F6 74%,#FFB3C1 82%,#FF7A95 92%);animation:igbtn 4.6s cubic-bezier(.5,.1,.4,.95) infinite}
 .igcard .ig-btn::after{content:"";position:absolute;inset:2px;z-index:-1;border-radius:10px;background:var(--red);transition:background-color .15s}
 @media (hover:hover){a.igcard:hover .ig-btn{background:transparent!important}a.igcard:hover .ig-btn::after{background:var(--red-press)}}
-@keyframes igbtn{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes igbtn{0%{transform:translate(-50%,-50%) rotate(0)}28%{transform:translate(-50%,-50%) rotate(150deg)}45%{transform:translate(-50%,-50%) rotate(118deg)}72%{transform:translate(-50%,-50%) rotate(290deg)}100%{transform:translate(-50%,-50%) rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.igcard .ig-btn::before{animation:none}}
+a.igcard{position:relative;isolation:isolate;overflow:hidden;border-color:transparent!important;background:transparent!important}
+a.igcard::before{content:"";position:absolute;left:50%;top:50%;width:160%;aspect-ratio:1;z-index:-2;transform:translate(-50%,-50%);
+  background:conic-gradient(#F4E4E9 0 30%,#FFB3C1 40%,#D30041 46%,#FFB3C1 52%,#F4E4E9 62%,#F4E4E9 78%,#FF8FA3 86%,#F4E4E9 94%);animation:igcardr 7s cubic-bezier(.45,.05,.55,.95) infinite}
+a.igcard::after{content:"";position:absolute;inset:1.5px;z-index:-1;border-radius:15px;background:var(--card)}
+@keyframes igcardr{0%{transform:translate(-50%,-50%) rotate(0)}30%{transform:translate(-50%,-50%) rotate(-140deg)}50%{transform:translate(-50%,-50%) rotate(-95deg)}80%{transform:translate(-50%,-50%) rotate(-300deg)}100%{transform:translate(-50%,-50%) rotate(-360deg)}}
+@media (hover:hover){a.igcard:hover{border-color:transparent!important}}
+@media (prefers-reduced-motion:reduce){a.igcard::before{animation:none}}
 .langpick h2 .sep{font-style:normal;font-weight:500;color:#D30041;opacity:1}
 .sec-title{font-family:var(--font) !important;text-transform:none !important;color:var(--red) !important;font-weight:800 !important;font-size:clamp(15px,4.4vw,20px) !important;letter-spacing:-.02em !important;line-height:1.2 !important;background:none !important;border:0 !important;border-radius:0 !important;padding:0 !important}
 .langpick h2 span{color:var(--red-mid) !important;font-style:italic;font-weight:600 !important;font-family:var(--font) !important;font-size:inherit !important;letter-spacing:-.02em !important;text-transform:none !important;margin:0 !important;display:inline !important}
