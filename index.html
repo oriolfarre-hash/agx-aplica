@@ -581,10 +581,15 @@ a.igcard:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .igcard .ig-id b{font-size:22px!important;letter-spacing:-.01em}
 .igcard .ig-id span{font-size:15px!important;margin-top:2px}
 .igcard .ig-av{position:relative;overflow:hidden;isolation:isolate;background:none!important}
-.igcard .ig-av::before{content:"";position:absolute;inset:-30%;z-index:-1;background:conic-gradient(#D30041,#FF5A7A,#FFB3C1,#FFF1F4,#FF8FA3,#E8003F,#D30041);animation:igring 2.6s linear infinite}
+.igcard .ig-av::before{content:"";position:absolute;inset:-30%;z-index:-1;background:conic-gradient(from 20deg,#D30041,#FF5A7A,#63021c,#FF8FA3,#E8003F,#63021c,#FF3D6B,#D30041);animation:igring 3.7s cubic-bezier(.45,.05,.55,.95) infinite}
 .igcard .ig-av img{position:relative;z-index:1}
 @keyframes igring{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.igcard .ig-av::before{animation:none}}
+.igcard .ig-av::after{content:"";position:absolute;inset:-30%;z-index:-1;background:conic-gradient(from 200deg,transparent 0 18%,rgba(255,120,150,.85) 26%,transparent 34%,transparent 58%,rgba(99,2,28,.9) 66%,transparent 76%);animation:igring2 5.3s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes igring2{0%{transform:rotate(0)}35%{transform:rotate(-160deg)}60%{transform:rotate(-120deg)}100%{transform:rotate(-360deg)}}
+.igcard .ig-av img{border-color:#63021c!important}
+.igcard .ig-av{padding:7px!important;width:92px!important;height:92px!important}
+@media (prefers-reduced-motion:reduce){.igcard .ig-av::after{animation:none}}
 .langpick h2 .sep{font-style:normal;font-weight:500;color:#D30041;opacity:1}
 .sec-title{font-family:var(--font) !important;text-transform:none !important;color:var(--red) !important;font-weight:800 !important;font-size:clamp(15px,4.4vw,20px) !important;letter-spacing:-.02em !important;line-height:1.2 !important;background:none !important;border:0 !important;border-radius:0 !important;padding:0 !important}
 .langpick h2 span{color:var(--red-mid) !important;font-style:italic;font-weight:600 !important;font-family:var(--font) !important;font-size:inherit !important;letter-spacing:-.02em !important;text-transform:none !important;margin:0 !important;display:inline !important}
